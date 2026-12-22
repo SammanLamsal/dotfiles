@@ -1,6 +1,8 @@
 theme = Everforest Dark Hard
-font-family = Maple Mono NF
+font-size = 13.5
+font-family = OpenMono Nerd
 font-feature = -calt
+freetype-load-flags = hinting
 
 shell-integration-features = no-cursor
 cursor-style = block

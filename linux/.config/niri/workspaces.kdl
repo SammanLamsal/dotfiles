@@ -17,7 +17,7 @@ workspace "discord" {
 spawn-at-startup "firefox"
 spawn-at-startup "ghostty"
 spawn-at-startup "steam"
-spawn-at-startup "discord"
+spawn-at-startup "flatpak" "run" "com.discordapp.Discord"
 
 window-rule {
     match at-startup=true app-id="firefox"
@@ -25,7 +25,7 @@ window-rule {
 }
 
 window-rule {
-    match at-startup=true app-id="wezterm"
+    match at-startup=true app-id=r#"^com\.mitchellh\.ghostty$"#
     open-on-workspace "coding"
 }
 
@@ -35,6 +35,6 @@ window-rule {
 }
 
 window-rule {
-    match at-startup=true app-id="discord"
+    match at-startup=true app-id=r#"^(discord|com\.discordapp\.Discord)$"#
     open-on-workspace "discord"
 }
